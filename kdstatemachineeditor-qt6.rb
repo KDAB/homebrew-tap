@@ -1,8 +1,8 @@
 class KdstatemachineeditorQt6 < Formula
   desc "A Qt-based framework for creating Qt State Machine metacode using a graphical user interface"
   homepage "https://github.com/KDAB/KDStateMachineEditor"
-  url "https://github.com/KDAB/KDStateMachineEditor/releases/download/v2.3.1/KDStateMachineEditor-2.3.1.tar.gz"
-  sha256 "042d2b3a914c12a09910936ed5ea43e010c11a4b30dc23e783c92e919f7b2028"
+  url "https://github.com/KDAB/KDStateMachineEditor/releases/download/v2.4.0/KDStateMachineEditor-2.4.0.tar.gz"
+  sha256 "b1c5b68cbab429563bf34aca1af41e6ec5f32967b479ccb94fe35d0679d94efb"
   head "https://github.com/KDAB/KDStateMachineEditor.git"
 
   depends_on "qt@6" => "with-d-bus"
